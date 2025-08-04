@@ -1,0 +1,33 @@
+2025-08-02 22:09:13 INFO  com.meesho.base.Base - Chrome driver in setup
+2025-08-02 22:09:17 INFO  com.meesho.base.Base - Chrome browser is open
+2025-08-02 22:09:17 INFO  com.meesho.base.Base - window maximized
+2025-08-02 22:09:17 INFO  com.meesho.base.Base - All cookies are deleted
+2025-08-02 22:09:17 INFO  com.meesho.base.Base - page load timeout is set
+2025-08-02 22:09:17 INFO  com.meesho.base.Base - Implicit wait added
+2025-08-02 22:09:18 INFO  com.meesho.base.Base - Url open
+2025-08-02 22:09:20 INFO  com.meesho.base.Base - login successful
+2025-08-02 22:09:21 INFO  com.meesho.base.Base - Browser is closed
+2025-08-02 22:09:21 INFO  com.meesho.base.Base - Chrome driver in setup
+2025-08-02 22:09:23 INFO  com.meesho.base.Base - Chrome browser is open
+2025-08-02 22:09:23 INFO  com.meesho.base.Base - window maximized
+2025-08-02 22:09:23 INFO  com.meesho.base.Base - All cookies are deleted
+2025-08-02 22:09:23 INFO  com.meesho.base.Base - page load timeout is set
+2025-08-02 22:09:23 INFO  com.meesho.base.Base - Implicit wait added
+2025-08-02 22:09:23 INFO  com.meesho.base.Base - Url open
+2025-08-02 22:09:40 INFO  com.meesho.base.Base - Browser is closed
+2025-08-04 09:53:21 INFO  com.meesho.test.LoginTest - Chrome driver in setup
+2025-08-04 09:53:25 INFO  com.meesho.test.LoginTest - Chrome browser is open
+2025-08-04 09:53:25 INFO  com.meesho.test.LoginTest - window maximized
+2025-08-04 09:53:25 INFO  com.meesho.test.LoginTest - All cookies are deleted
+2025-08-04 09:53:25 INFO  com.meesho.test.LoginTest - page load timeout is set
+2025-08-04 09:53:25 INFO  com.meesho.test.LoginTest - Implicit wait added
+2025-08-04 09:53:26 INFO  com.meesho.test.LoginTest - Url open
+2025-08-04 09:53:28 INFO  com.meesho.test.LoginTest - login successful
+2025-08-04 09:53:29 INFO  com.meesho.test.LoginTest - Browser is closed
+2025-08-04 09:53:29 INFO  com.meesho.test.HomeTest - Chrome driver in setup
+2025-08-04 09:53:31 INFO  com.meesho.test.HomeTest - Chrome browser is open
+2025-08-04 09:53:31 INFO  com.meesho.test.HomeTest - window maximized
+2025-08-04 09:53:31 INFO  com.meesho.test.HomeTest - All cookies are deleted
+2025-08-04 09:53:31 INFO  com.meesho.test.HomeTest - page load timeout is set
+2025-08-04 09:53:31 INFO  com.meesho.test.HomeTest - Implicit wait added
+2025-08-04 09:53:32 INFO  com.meesho.test.HomeTest - Url open
